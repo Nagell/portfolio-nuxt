@@ -53,19 +53,22 @@
                                 type="button"
                                 variant="outline"
                                 role="combobox"
-                                :class="cn('w-[200px] justify-between', !values.image && 'text-muted-foreground')"
+                                :class="cn('w-full max-w-sm justify-between', !values.image && 'text-muted-foreground')"
                                 :data-testid="testIds.admin.projects.dialog.image"
                             >
-                                {{ filterImageName }}
+                                <span class="truncate">
+                                    {{ filterImageName }}
+                                </span>
                                 <ChevronsUpDown class="ml-2 h-4 w-4 shrink-0 opacity-50" />
                             </Button>
                         </FormControl>
                     </PopoverTrigger>
                     <PopoverContent
-                        class="w-[200px] p-0"
+                        class="w-(--reka-popover-trigger-width) p-0"
                     >
                         <Command>
                             <CommandInput
+                                class="border-0 px-0 focus:ring-0"
                                 placeholder="Select an image"
                                 :data-testid="testIds.admin.projects.dialog.imagePopover"
                             />
@@ -79,9 +82,14 @@
                                         @select="() => setFieldValue('image', useGetPublicURL(image.name))"
                                     >
                                         <Check
-                                            :class="cn('mr-2 h-4 w-4', image.name === filterImageName ? 'opacity-100' : 'opacity-0')"
+                                            :class="cn('mr-2 h-4 w-4 shrink-0', image.name === filterImageName ? 'opacity-100' : 'opacity-0')"
                                         />
-                                        {{ image.name }}
+                                        <span
+                                            class="truncate"
+                                            :title="image.name"
+                                        >
+                                            {{ image.name }}
+                                        </span>
                                     </CommandItem>
                                 </CommandGroup>
                             </CommandList>
