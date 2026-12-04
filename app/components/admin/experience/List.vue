@@ -96,7 +96,7 @@
         {
             id: 'actions',
             enableHiding: false,
-            meta: { class: 'sticky right-0 z-10 bg-background' },
+            meta: { class: 'sticky right-0 z-10 w-px text-right bg-background group-hover:bg-linear-to-r group-hover:from-muted/50 group-hover:to-muted/50' },
             cell: ({ row }) => {
                 const item = row.original
 
