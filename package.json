@@ -47,7 +47,7 @@
         "reka-ui": "^2.10.1",
         "shadcn-nuxt": "^2.7.4",
         "tailwind-merge": "^3.6.0",
-        "tar": "^8.0.2",
+        "tar": "^8.2.2",
         "vee-validate": "^4.15.1",
         "vue-sonner": "^2.0.9",
         "vue3-simple-icons": "^16.10.0",
@@ -84,7 +84,7 @@
         "vue-tsc": "^3.3.5"
     },
     "resolutions": {
-        "tar": "^8.0.2",
+        "tar": "^8.2.2",
         "vite": "^8.2.4",
         "@vue/devtools-kit": ">=8.0.3"
     },
@@ -97,7 +97,7 @@
             "fast-xml-builder": ">=1.1.7",
             "postcss": ">=8.5.18",
             "srvx": ">=0.11.13",
-            "brace-expansion": ">=5.0.9",
+            "brace-expansion": ">=5.1.6",
             "js-yaml": ">=4.3.1",
             "tinyglobby>picomatch": "^4.0.4",
             "picomatch@2": "^2.3.2",
@@ -121,7 +121,7 @@
             "sharp": ">=0.35.0",
             "@tailwindcss/typography>postcss-selector-parser": "^6.1.6",
             "glob": "^14.0.7",
-            "minimatch@>=7.0.0 <11.0.1": ">=11.0.1"
+            "minimatch@>=7.0.0 <11.0.25": ">=11.0.25"
         },
         "onlyBuiltDependencies": [
             "@parcel/watcher",
